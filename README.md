@@ -1,26 +1,17 @@
 # Rania Jarral
 
-Hi, I’m Rania! I’m an Android dev with a focus on clean design and practical builds for startups and solo founders. When I’m not working on apps, you’ll usually find me tinkering with web and front-end projects just for fun!
+Android & Flutter Developer focused on building practical, real-world apps.
 
-I specialize in Android and Flutter but often branch into the frontend when needed. Whether it's a fintech dashboard, an NFC utility, or a sleek portfolio, I’m all about getting it shipped.
+I work on things like NFC utilities, fintech-style dashboards, and clean, usable interfaces. I also branch into frontend when needed to bring ideas to life end-to-end.
+
+Tech: Flutter • Kotlin • Java • Firebase • JavaScript  
+
+I care about shipping products people can actually use.
 
 > Explore some of my work in the [Projects Repo](https://github.com/raniajarral/portfolio-projects)
 
 ---
 
-## Tech Stack
+## Let’s Connect!
 
-**Web**  
-HTML / CSS · JavaScript · React
-
-**Mobile**  
-Flutter · Dart · Kotlin 
-
-**Backend & Tools**  
-Firebase · Git & GitHub 
-
----
-
-## Let’s Connect
-
-Email — [rania.jarral@connectprax.com](mailto:rania.jarral@connectprax.com)  
+Email — rania.jarral@connectprax.com

@@ -15,8 +15,7 @@
 </table><p align="center">
   <img align="middle" src="./rania-projects.gif" width="300" alt="ASCII terminal opens the projects folder.">
   &nbsp;&nbsp;
-  <strong>Want to see more?</strong>
-  <a href="https://github.com/raniajarral/projects">Check out my project repo.</a>
+  Want to see more? <a href="https://github.com/raniajarral/projects"><kbd> Check out my project repo.</kbd></a>
 </p><p align="right"></p><p align="center">
   <strong><code>$ rania contact</code></strong><br>
   <a href="https://www.linkedin.com/in/rania-jarral/"><kbd>🔴 LINKEDIN</kbd></a>
